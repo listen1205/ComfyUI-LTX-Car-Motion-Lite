@@ -13,6 +13,11 @@ Generate a short camera move from two compatible photos of the same product. The
 | ![Side profile, full stationary car](input/ProductMotionLite_01.png) | ![Front three-quarter view of the same car](input/ProductMotionLite_02.png) |
 
 These two AI-generated illustrations are sample inputs, not real car photography or a guarantee of the generated result.
+## Demo — AI Generated Camera Motion
+
+
+https://github.com/user-attachments/assets/61ceea3f-24ff-429e-879d-c105db3af3b3
+
 
 ## What Lite does
 
